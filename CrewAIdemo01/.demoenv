@@ -1,0 +1,35 @@
+# 使用这个配置文件复制名称变更为 .env，并根据需要填写以下选项：
+## 1. OpenAI（付费，需要API密钥）
+## 2. Ollama（完全免费，本地运行，推荐）
+## 3. Groq（免费API，速度快，推荐使用）
+## 4. Google Gemini（免费API，已达配额上限，暂时禁用）
+## 注意：只需配置其中一个选项，其他选项保持注释状态即可。
+## 不要上传.env文件到公共仓库，确保API密钥安全。
+
+# ===== SSL 证书配置（如果遇到 SSL 错误，设置为 true） =====
+DISABLE_SSL_VERIFY=true
+
+# ===== 选项1: OpenAI（付费，需要API密钥） =====
+# OPENAI_API_KEY=your_openai_api_key_here
+# OPENAI_MODEL_NAME= gpt-4-0613
+
+# ===== 选项2: Ollama（完全免费，本地运行，推荐） =====
+# 1. 先安装 Ollama: https://ollama.ai/
+# 2. 下载模型: ollama pull llama3.2
+# 3. 启动服务: ollama serve
+# OLLAMA_MODEL=
+
+# ===== 选项3: Groq（免费API，速度快）⭐ 推荐使用 =====
+# 注册获取免费API: https://console.groq.com/keys
+# 将下面的 your_groq_api_key_here 替换为您的实际 API Key
+
+# GROQ_API_KEY=your_groq_api_key_here
+# 模型名称（不要加 groq/ 前缀，代码会自动添加）
+# GROQ_MODEL=llama-3.3-70b-versatile
+
+# ===== 选项4: Google Gemini（免费API，已达配额上限，暂时禁用） =====
+# 获取免费API: https://aistudio.google.com/apikey
+# https://aistudio.google.com/api-keys?projectFilter=my-project-key-485505
+# GOOGLE_API_KEY= your_google_api_key_here
+# 模型名称（不要加 gemini/ 前缀，代码会自动添加）
+# GEMINI_MODEL= gemini-1.5-pro
